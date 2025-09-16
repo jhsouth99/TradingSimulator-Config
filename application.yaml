@@ -1,0 +1,4 @@
+token:
+  expiration_time: 864000000 
+  secret: secretkey-tradingsimulator-2025-jh
+
